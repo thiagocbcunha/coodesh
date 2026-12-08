@@ -1,3 +1,12 @@
+https://docs.google.com/spreadsheets/d/1gi89DBWuwpnS0JHyCzHjou8hZhME1TQHdGiAmAR45Lg/edit?usp=sharing
+
+5 pontos positivos
+
+Separa lançamentos e consolidação, reduzindo a dependência entre os serviços. Grava o lançamento e seu evento juntos, evitando registros parcialmente salvos. Evita aplicar novamente eventos já processados e trata conflitos de atualização. Documenta requisitos, decisões, riscos e migração gradual do legado. Inclui autenticação, acesso administrativo e testes de regras e integração. 5 pontos negativos
+
+Reenviar um cadastro após falha de conexão pode duplicar o lançamento financeiro. O encaminhamento de mensagens com erro pode perdê-las por não aguardar confirmação do broker. O CI mais recente falhou antes de executar os testes do projeto. Os testes automatizados não cobrem a integração real com SQL Server e RabbitMQ. Alertas e indicadores essenciais de atraso da consolidação ainda não estão implementados. Parecer: não continuar para a próxima etapa de Sênior nesta entrega. Apesar da boa estrutura, as lacunas de integridade financeira e confiabilidade têm peso decisivo.
+
+
 # DBA Challenge 20240802
 
 ## Queries Avançadas
